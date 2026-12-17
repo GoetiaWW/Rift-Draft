@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Keep your draft settings and recent matches in one window.</strong><br>
+  <strong>See your recent games and compare lane opponents before you queue.</strong><br>
   A Windows companion for League of Legends, built with C# and WPF.
 </p>
 
@@ -15,12 +15,14 @@
 </p>
 
 <p align="center">
-  <img src="./assets/home.png" width="920" alt="Support is selected in green. Nautilus is the preferred hover, Caitlyn is the ban, and recent matches are shown on the right.">
+  <img src="./assets/home.png" width="920" alt="Support is selected in gold. Nautilus is the preferred hover, Caitlyn is the ban, and recent matches are shown on the right.">
 </p>
 
 ## Draft settings
 
 I wanted to switch from Jungle to Support without having to set up my champions again. Rift Draft remembers separate choices for each role and account. Use the tabs to edit your settings. When League assigns your role, Rift Draft loads the saved choices for that role automatically. A role with no saved choices stays manual. The queue clock follows the time reported by League.
+
+The gold icon shows which role you're editing. Frequent picks and bans appear beneath your choices. Select a portrait to save a different champion for that role. The ban picker shows how often each champion’s team won when they faced each other, with a warning for small samples.
 
 <p align="center">
   <img src="./assets/picker.png" width="920" alt="Champion search with portraits and names in a scrollable grid">
@@ -28,28 +30,38 @@ I wanted to switch from Jungle to Support without having to set up my champions 
 
 ## Match history
 
-Browse up to 20 recent games for a saved account, including results, champions, match duration and K/D/A. Viewing another account leaves the signed-in player in control of the draft.
+Check your rank and LP, then scan up to 20 games for CS per minute, kill participation, vision and gold. The arrows in the damage column switch between damage dealt to champions and total damage taken. Rift Draft estimates your position among all ten players. It awards MVP to its highest-rated player on the winning team and SVP to the highest on the losing team. These are local ratings.
+
+Open the account menu to browse another saved history. Your signed-in account keeps control of the draft. The arrow beside the rank reveals optional external profile links.
+
+<p align="center">
+  <img width="920" src="./assets/accounts.png" alt="Switch between saved histories while keeping the current draft active">
+</p>
 
 ## Matchups
 
-Select a champion and an opponent to open their matchup on OP.GG, or use the U.GG link to see a champion’s counters. Exploring a matchup leaves your draft preferences unchanged.
+Choose a champion and Rift Draft selects the most frequent lane opponent. The meter shows how often the opponent’s team won. Red means above 50%, gold means exactly 50%, and green means below 50%. Each result includes the number of games and whether it covers one lane or all roles.
+
+Compare four alternative picks without changing your saved hover. Their win rates use each alternative’s perspective. Larger samples carry more weight in the ordering.
 
 <p align="center">
-  <img width="49%" src="./assets/accounts.png" alt="Switch between saved histories">
-  <img width="49%" src="./assets/matchups.png" alt="Nautilus and Thresh selected for a matchup comparison">
+  <img width="920" src="./assets/matchups.png" alt="Nautilus against Thresh with opponent frequencies and four alternative picks">
 </p>
+
+The app stores aggregate counts from 840,431 EUW ranked games played October 24 through November 22, 2026. These historical results come from [heyitsfahd’s LoLGamesDataset](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) (MIT). Individual match outcomes depend on more than the champions selected.
 
 ## Project status
 
-**Design preview · Version 0.4.2**  
-This repository showcases the Windows app. The source is private and there is no public download. All screenshots use demonstration accounts and sample games.
+**Design preview · Version 0.5.0**  
+This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
 The experimental build includes automated ready checks, hovers and bans. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
 
 ## Privacy and credits
 
-Settings and recent match summaries stay on the user’s PC. Opening external links sends the selected profile or champion details to the chosen site. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, personal ban history and recent match summaries stay on the user’s PC. Opening an external profile link sends the selected profile to that site. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
 
 Rift Draft isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
 <p align="center"><strong>By Dev.Goetia</strong> &nbsp; · &nbsp; <a href="https://github.com/GoetiaWW">GitHub</a> &nbsp; · &nbsp; <a href="https://github.com/GoetiaWW/Rift-Reset">Rift Reset</a></p>
+
