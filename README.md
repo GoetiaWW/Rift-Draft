@@ -20,9 +20,9 @@
 
 ## Draft settings
 
-I wanted to switch from Jungle to Support without having to set up my champions again. Rift Draft remembers separate choices for each role and account. Use the tabs to edit your settings for Normal Draft, Ranked Solo/Duo and Ranked Flex. When League assigns your role, Rift Draft loads the saved choices for that role automatically. A role with no saved choices stays manual. The queue clock follows the time reported by League. Each action gets its own countdown. The wait shortens when planning or ban time runs low. Press Esc with the app focused to pause.
+I wanted to switch from Jungle to Support without having to set up my champions again. Rift Draft remembers separate choices for each role and account. Use the tabs to edit your settings for Normal Draft, Ranked Solo/Duo and Ranked Flex. When League assigns your role, Rift Draft loads the saved choices for that role automatically. All five roles work, including your second choice and autofill. The queue clock follows the time reported by League. Each action gets its own countdown. The wait shortens when planning or ban time runs low. Press Esc with the app focused to pause.
 
-The gold icon shows which role you're editing. Frequent picks and bans appear beneath your choices. Select a portrait to save a different champion for that role. The ban picker shows how often each champion’s team won when they faced each other, with a warning for small samples.
+The gold icon shows which role you’re editing. A saved hover comes first. If it’s unavailable or you have no fixed pick, Rift Draft looks at your recent games in that role and your champion mastery. It skips teammates’ choices and leaves lock-in to you. Bans only use the champion you explicitly saved for the assigned role. The ban picker shows how often each champion’s team won when they faced each other, with a warning for small samples.
 
 <p align="center">
   <img src="./assets/picker.png" width="920" alt="Champion search with portraits and names in a scrollable grid">
@@ -58,14 +58,14 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Design preview · Version 0.5.4**  
+**Design preview · Version 0.6.0**  
 This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
 The experimental build includes automated ready checks, hovers and bans. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
 
 ## Privacy and credits
 
-Settings, personal ban history and recent match summaries stay on the user’s PC. Opening an external profile link sends the selected profile to that site. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, champion mastery order, personal ban history and recent match summaries stay on the user’s PC. Opening an external profile link sends the selected profile to that site. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
 
 Rift Draft isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
