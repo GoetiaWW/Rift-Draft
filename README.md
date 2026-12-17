@@ -40,19 +40,25 @@ Open the account menu to browse another saved history. Your signed-in account ke
 
 ## Matchups
 
-Choose a champion and Rift Draft selects the most frequent lane opponent. The meter shows how often the opponent’s team won. Red means above 50%, gold means exactly 50%, and green means below 50%. Each result includes the number of games and whether it covers one lane or all roles.
+Choose a champion to see their most-played role and frequent opponents. Select any lane icon under either champion to compare that exact pair of roles. The percentage beside a role shows how often the champion played there. The meter shows how often the opponent’s team won. Red means above 50%, gold means exactly 50%, and green means below 50%. Each comparison shows the number of games and the difference from 50%.
 
-Compare four alternative picks without changing your saved hover. Their win rates use each alternative’s perspective. Larger samples carry more weight in the ordering.
+Compare up to four alternative picks without changing your saved hover. Their win rates use each alternative’s perspective. Larger samples carry more weight in the ordering.
 
 <p align="center">
-  <img width="920" src="./assets/matchups.png" alt="Nautilus against Thresh with opponent frequencies and four alternative picks">
+  <img width="920" src="./assets/matchups.png" alt="Nautilus against Thresh with lane selectors, opponent frequencies and four alternative picks">
+</p>
+
+Champion search opens over the current matchup. Type a name or double-click a portrait to compare another champion.
+
+<p align="center">
+  <img width="920" src="./assets/matchpicker.png" alt="A compact champion search window with the matchup visible in the background">
 </p>
 
 The app stores aggregate counts from 840,431 EUW ranked games played October 24 through November 22, 2026. These historical results come from [heyitsfahd’s LoLGamesDataset](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) (MIT). Individual match outcomes depend on more than the champions selected.
 
 ## Project status
 
-**Design preview · Version 0.5.0**  
+**Design preview · Version 0.5.1**  
 This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
 The experimental build includes automated ready checks, hovers and bans. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
