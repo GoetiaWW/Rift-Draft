@@ -20,7 +20,7 @@
 
 ## Draft settings
 
-I wanted to switch from Jungle to Support without having to set up my champions again. Rift Draft remembers separate choices for each role and account. A green icon marks the selected role, and the queue clock follows the time reported by League.
+I wanted to switch from Jungle to Support without having to set up my champions again. Rift Draft remembers separate choices for each role and account. Use the tabs to edit your settings. When League assigns your role, Rift Draft loads the saved choices for that role automatically. A role with no saved choices stays manual. The queue clock follows the time reported by League.
 
 <p align="center">
   <img src="./assets/picker.png" width="920" alt="Champion search with portraits and names in a scrollable grid">
@@ -41,7 +41,7 @@ Select a champion and an opponent to open their matchup on OP.GG, or use the U.G
 
 ## Project status
 
-**Design preview · Version 0.4.0**  
+**Design preview · Version 0.4.2**  
 This repository showcases the Windows app. The source is private and there is no public download. All screenshots use demonstration accounts and sample games.
 
 The experimental build includes automated ready checks, hovers and bans. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
