@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-labelledby="title desc">
+<title id="title">Rift Draft</title><desc id="desc">By Dev.Goetia. A League of Legends desktop companion for Windows.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2="0"><stop stop-color="#12171e"/><stop offset=".6" stop-color="#11171f"/><stop offset="1" stop-color="#16232b"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f8dc9d"/><stop offset="1" stop-color="#d7a660"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 44V0H44" fill="none" stroke="#36464e" opacity=".38"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#11171f"/><stop offset="1" stop-color="#11171f" stop-opacity="0"/></linearGradient>
+ <g id="node"><circle r="9" fill="#141c23" stroke="#d9b579" stroke-width="2"/><circle r="3.2" fill="#f1d598"/></g>
+</defs>
+<path fill="url(#night)" d="M0 0H1200V244H0Z"/>
+<path fill="url(#grid)" d="M620 0H1200V244H620Z"/>
+<path fill="url(#fade)" d="M620 0H910V244H620Z"/>
+<g fill="none" stroke-linecap="round">
+ <g stroke="#465a61" stroke-width="1.5"><path d="M614 245 843 16H998L1100 118V180L1035 245"/><path d="M728 245 950 23H1025L1140 138V191L1087 244"/><path d="M837 246 1084 -1M865 246 1111 0M948 246 1194 0"/></g>
+ <path d="M708 214H791L960 45H1068L1153 130" stroke="#bd9760" stroke-width="2"/>
+ <path d="M697 179H769L880 68H924L1040 184H1116L1199 101" stroke="#558073" stroke-width="2"/>
+ <path d="M875 245 1144 -24" stroke="#e1bf7e" stroke-width="2.5"/>
+ <path d="M964 48 1038 122 964 196 890 122Z" stroke="#7c9298" stroke-width="1.5" fill="#131d25"/>
+ <path d="M964 60 1026 122 964 184 902 122Z" stroke="#344e55"/>
+ <path d="M936 119 958 142 995 101" stroke="#84dfba" stroke-width="8" stroke-linejoin="round"/>
+ <use href="#node" x="791" y="214"/><use href="#node" x="864" y="141"/><use href="#node" x="1068" y="45"/><use href="#node" x="1128" y="105"/>
+</g>
+<path transform="translate(62 66) scale(2.42)" fill="url(#gold)" fill-rule="evenodd" d="M21 0 41 10 21 21 1 10Z M21 5 11 10 21 16 31 10Z M1 16 21 27 41 16V22L21 33 1 22Z M1 28 21 39 41 28V34L21 45 1 34Z"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+ <text x="203" y="125" font-size="76" font-weight="700" fill="#fcf8f0" letter-spacing="-3">Rift Draft</text>
+ <text x="207" y="170" font-size="25" font-weight="500" fill="#eac888">By Dev.Goetia</text>
+ <circle cx="409" cy="162" r="3.4" fill="#778995"/><text x="432" y="170" font-size="24" fill="#b0beca">Windows</text>
+</g>
+</svg>
