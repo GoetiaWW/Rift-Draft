@@ -2,9 +2,17 @@
   <img src="./assets/banner.svg" width="100%" alt="Veyra for Windows — By Dev.Goetia">
 </p>
 
-![Shift+X team panel with demo players](./assets/panel.png)
+<p align="center"><strong>League of Legends companion for Windows</strong><br>Version 0.10.3 · C# · WPF · WebView2</p>
 
-<p align="center"><strong>Veyra 0.9.1</strong> · League of Legends companion for Windows<br>C# · WPF · WebView2 · By Dev.Goetia</p>
+<p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.10.3/Veyra-0.10.3-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.10.3">Release notes and checksum</a></p>
+
+## In a match
+
+Press **Ctrl+X** for both teams, rank and win rate where available, KDA, CS and your item path. Drag the header to move the panel within League. Click outside or press Ctrl+X again to hide it. The shortcut is active while League has focus in a match. Use windowed or borderless mode.
+
+<p align="center"><img src="./assets/panel.png" width="688" alt="Compact team panel using demonstration players with a Sylas Jungle item path"></p>
+
+## Players and news
 
 Click the Veyra logo to search for a player on their server, open a champion guide or catch up on [League news](https://www.leagueoflegends.com/en-us/news/). The Patch notes tab lists titles from [Riot](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/) and the [League wiki](https://wiki.leagueoflegends.com/en-us/Patch). Open a title to read the article in Veyra.
 
@@ -17,6 +25,8 @@ Choose All to see every champion in their most-played lane, or filter by role. S
 ![Champion rankings with champion portraits and win rates](./assets/01-Tier-board.png)
 
 Select a champion to compare rune pages, spells, items, matchups and a four-row ability order. Veyra estimates the opposing lane from visible locked picks and historical role frequencies. You can correct it manually. Build suggestions display pick rates and win rates where data is available. Each component has its own sample.
+
+**Save to League** sends the previewed build to **Collection → Items** and checks the result. The guide, overlay and export share the same champion and role data. Item sets use patch 26.24 samples. Fewer than 100 core builds count as a small sample. Builds without reliable item data cannot be saved. Later item groups show options for each slot. Rune pages have their own controls. Every Jungle pair includes Smite. Choose D or F for Smite in Jungle and Flash in other roles. Keep preserves your current key where possible.
 
 ![Fizz Jungle guide](./assets/jungle-build.png)
 
@@ -58,7 +68,7 @@ The gold icon shows which role you’re editing. A saved hover comes first. If i
 
 ## Profile
 
-Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Click a name to open a public profile. Click the portrait to see that player's match stats. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
+Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Click a name to open a public profile with available recent games. Expand a match for damage, gold, vision and KDA. Click the portrait to see that player's match stats. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
 
 ![Daily record and match cards with both teams](./assets/history.png)
 
@@ -69,10 +79,6 @@ Hover over the account name to browse saved profiles. Each day shows wins, losse
 ![Role-specific benchmarks and tier selector](./assets/rank-compare.png)
 
 The all-role averages come from [SenseOS](https://senseos.gg/guides/league-of-legends/cs-kda-and-game-length-by-rank/). Role comparisons use [EUW ranked match data](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) for Platinum through Challenger lobby averages and [Fogbreak](https://fogbreak.eu/numbers-by-rank/) for role medians. [Am I Tilted?](https://amitilted.com/stats) supplies NA benchmarks and [Gamercraft](https://www.gamercraft.com/blog-posts/lol-kda-cs-vision-benchmarks-by-rank) supplies lower-tier KDA medians. Where a source pools Master and above, the UI shows Master+. The [15-minute win estimate](https://fogbreak.eu/numbers-by-rank/gold-lead-at-15/) uses a historical gold difference by rank. It does not account for team compositions or objectives.
-
-### Live match
-
-Press **Shift+X** to toggle a separate team panel during borderless or windowed play. It reads the [Live Client Data API](https://developer.riotgames.com/docs/lol#live-client-data-api) and shows both teams, current scores, CS, levels and available ranked records.
 
 ## Matchups
 
@@ -94,11 +100,11 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Design preview · Version 0.9.1**
+**Windows test release · Version 0.10.3**
 
-This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
+[Download the Windows x64 installer](https://github.com/GoetiaWW/Veyra/releases/download/v0.10.3/Veyra-0.10.3-Setup.msi) or check the [release notes and checksum](https://github.com/GoetiaWW/Veyra/releases/tag/v0.10.3). The installer is unsigned. Application source remains private. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
-The experimental build includes automated ready checks, hovers, bans and spell selection. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
+The experimental build includes automated ready checks, hovers, bans and spell selection. [Riot’s guidance on third-party applications](https://support-leagueoflegends.riotgames.com/hc/en-us/articles/225266848-Third-Party-Applications) warns that automation can put an account at risk. The project has no Riot endorsement.
 
 ## Privacy and credits
 
