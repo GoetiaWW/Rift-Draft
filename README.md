@@ -4,7 +4,7 @@
 
 ![Shift+X team panel with demo players](./assets/panel.png)
 
-<p align="center"><strong>Veyra 0.9.0</strong> · League of Legends companion for Windows<br>C# · WPF · WebView2 · By Dev.Goetia</p>
+<p align="center"><strong>Veyra 0.9.1</strong> · League of Legends companion for Windows<br>C# · WPF · WebView2 · By Dev.Goetia</p>
 
 Click the Veyra logo to search for a player on their server, open a champion guide or catch up on [League news](https://www.leagueoflegends.com/en-us/news/). The Patch notes tab lists titles from [Riot](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/) and the [League wiki](https://wiki.leagueoflegends.com/en-us/Patch). Open a title to read the article in Veyra.
 
@@ -94,7 +94,7 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Design preview · Version 0.9.0**
+**Design preview · Version 0.9.1**
 
 This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
