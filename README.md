@@ -21,7 +21,7 @@
 
 ## Tier list
 
-Pick a lane to browse the board. Sort by win rate or games played under Rankings, or open Spotlight for the highest-ranked picks. The board uses historical EUW matches. A champion needs 3,000 games in a role to earn a tier. We sort by the lower bound of a 95% Wilson interval to give smaller samples less weight.
+Choose All to see every champion in their most-played lane, or filter by role. Sort by win rate or games played under Rankings, or open Spotlight for the highest-ranked picks. The board uses historical EUW matches. A champion needs 3,000 games in a role to earn a tier. We sort by the lower bound of a 95% Wilson interval to give smaller samples less weight.
 
 ![Jungle tier board with champion portraits and win rates](./assets/01-Tier-board.png)
 
@@ -29,9 +29,11 @@ Select a champion to compare rune pages, spells, items, matchups and a four-row 
 
 ![Sion Jungle with three rune pages and separate Q, W, E and R rows](./assets/04-Sion.png)
 
-**Copy build** saves an item set and activates a dedicated Veyra rune page in League. **Apply runes** handles just the rune page. Both actions require a click. The clipboard button copies text. Spells, purchases and leveling stay manual. The integration is experimental.
+**Copy build** saves an item set and activates a dedicated Veyra rune page in League. **Apply runes** handles just the rune page. Both actions require a click. The clipboard button copies text. Auto spells checks the selected role and applies the recommended pair once after lock-in. It keeps Flash on its existing key when recommended. Purchases and leveling stay manual. The integration is experimental.
 
 Sion Jungle includes sample item paths from [OP.GG](https://op.gg/lol/champions/sion/build/jungle) and [OneTricks](https://www.onetricks.gg/champions/builds/Sion?role=jungle) and a skill order from [U.GG](https://u.gg/lol/champions/sion/build/jungle). Other item paths and supported skill orders are examples.
+
+Champion select opens your champion's guide. For supported roles, the guide checks [OP.GG build stats](https://op.gg/lol/champions/sion/build/jungle?target_champion=leesin) for the visible matchup. Expand **Details** to compare sample sizes and win rates, then import the suggested items and runes. Each component has its own sample. Late-item win rates only include games that reached those items.
 
 ### Counters
 
@@ -59,15 +61,17 @@ The gold icon shows which role you’re editing. A saved hover comes first. If i
 
 ## Match history
 
-Check your rank and LP, then scan up to 20 games for CS per minute, kill participation, vision and gold. The arrows in the damage column switch between damage dealt to champions and total damage taken. Veyra estimates your position among all ten players. It awards MVP to its highest-rated player on the winning team and SVP to the highest on the losing team. These are local ratings.
+Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Choose a player to compare items, runes, damage, gold, vision and multikills. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
 
-Open the account menu to browse another saved history. Your signed-in account keeps control of the draft. The expanded table adds role, opponent and date when available.
+![Daily record and match cards with both teams](./assets/history.png)
 
-![Expanded match history](./assets/history.png)
+![Ten-player scoreboard and individual stats](./assets/scoreboard.png)
 
-<p align="center">
-  <img width="920" src="./assets/accounts.png" alt="Switch between saved histories while keeping the current draft active">
-</p>
+**Rank comparison** lets you compare the same role across Iron through Challenger. The center mark is the selected benchmark. The opponent filter uses the ranks returned at lookup time. The champion pool and LP chart use local records, with gaps left unfilled. Mouse side buttons and Alt+Left or Alt+Right move through the app.
+
+![Role-specific benchmarks and tier selector](./assets/rank-compare.png)
+
+The all-role averages come from [SenseOS](https://senseos.gg/guides/league-of-legends/cs-kda-and-game-length-by-rank/). Role comparisons use [EUW ranked match data](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) for Platinum through Challenger lobby averages and [Fogbreak](https://fogbreak.eu/numbers-by-rank/) for role medians. [Am I Tilted?](https://amitilted.com/stats) supplies NA benchmarks and [Gamercraft](https://www.gamercraft.com/blog-posts/lol-kda-cs-vision-benchmarks-by-rank) supplies lower-tier KDA medians. Where a source pools Master and above, the UI shows Master+. The [15-minute win estimate](https://fogbreak.eu/numbers-by-rank/gold-lead-at-15/) uses a historical gold difference by rank. It does not account for team compositions or objectives.
 
 ## Matchups
 
@@ -89,15 +93,15 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Design preview · Version 0.7.1**
+**Design preview · Version 0.8.1**
 
 This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
-The experimental build includes automated ready checks, hovers and bans. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
+The experimental build includes automated ready checks, hovers, bans and spell selection. [Riot’s guidance on third-party applications](https://support.riotgames.com/en-us/riot/events/third-party-applications) warns that automation can put an account at risk. The project has no Riot endorsement.
 
 ## Privacy and credits
 
-Settings, champion mastery order, personal ban history and recent match summaries stay on the user’s PC. The Challenger tab requests public regional standings. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, champion mastery order, personal ban history and saved scoreboards, LP records and timelines stay on the user’s PC. The Challenger tab requests public regional standings. A build lookup sends champion and role selections to OP.GG. It excludes account IDs. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
