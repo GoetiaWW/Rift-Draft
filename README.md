@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Find your lane picks, compare opponents and plan a build before the game.</strong><br>
-  A Windows companion for League of Legends, built with C# and WPF.
+  A single-window League of Legends companion for Windows, built with C#, WPF and WebView2.
 </p>
 
 <p align="center">
@@ -31,7 +31,13 @@ Select a champion to compare rune pages, spells, items, matchups and a four-row 
 
 **Copy build** saves an item set and activates a dedicated Veyra rune page in League. **Apply runes** handles just the rune page. Both actions require a click. The clipboard button copies text. Spells, purchases and leveling stay manual. The integration is experimental.
 
-Sion Jungle includes sample item paths from [OP.GG](https://op.gg/lol/champions/sion/build/jungle) and [OneTricks](https://www.onetricks.gg/champions/builds/Sion?role=jungle) and a skill order from [U.GG](https://u.gg/lol/champions/sion/build/jungle). Other item paths and supported skill orders are examples. Compare sources also links to [DPM’s KR tier list](https://dpm.lol/tierlist?tier=emerald_plus&platform=kr).
+Sion Jungle includes sample item paths from [OP.GG](https://op.gg/lol/champions/sion/build/jungle) and [OneTricks](https://www.onetricks.gg/champions/builds/Sion?role=jungle) and a skill order from [U.GG](https://u.gg/lol/champions/sion/build/jungle). Other item paths and supported skill orders are examples.
+
+### Counters
+
+Choose an opponent by name or portrait. The left column shows threats to your champion. The right suggests other picks into your opponent. Each pair has at least 100 recorded games. Opening a different build keeps the opponent selected. Abilities includes the passive, Q/W/E/R descriptions, cooldowns and a level-by-level order where available.
+
+![Sion against Lee Sin with threats and alternative jungle picks](./assets/06-Counters.png)
 
 ### Challenger
 
@@ -39,7 +45,7 @@ Switch between EUW, EUNE, NA and KR. Each region shows 20 players with LP, wins 
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
-Press **F11** in either window to enter or leave full screen.
+Press **F11** to enter or leave full screen. The queue panel slides away when you switch sections. Select Draft to bring it back.
 
 ## Draft settings
 
@@ -55,7 +61,9 @@ The gold icon shows which role you’re editing. A saved hover comes first. If i
 
 Check your rank and LP, then scan up to 20 games for CS per minute, kill participation, vision and gold. The arrows in the damage column switch between damage dealt to champions and total damage taken. Veyra estimates your position among all ten players. It awards MVP to its highest-rated player on the winning team and SVP to the highest on the losing team. These are local ratings.
 
-Open the account menu to browse another saved history. Your signed-in account keeps control of the draft. The arrow beside the rank reveals optional external profile links.
+Open the account menu to browse another saved history. Your signed-in account keeps control of the draft. The expanded table adds role, opponent and date when available.
+
+![Expanded match history](./assets/history.png)
 
 <p align="center">
   <img width="920" src="./assets/accounts.png" alt="Switch between saved histories while keeping the current draft active">
@@ -71,7 +79,7 @@ Compare up to four alternative picks without changing your saved hover. Their wi
   <img width="920" src="./assets/matchups.png" alt="Nautilus against Thresh with lane selectors, opponent frequencies and four alternative picks">
 </p>
 
-Champion search opens over the current matchup. Type a name or double-click a portrait to compare another champion.
+Search either side by name and click a portrait, or open the compact picker from the center of the matchup. Type a name or double-click a portrait to compare another champion.
 
 <p align="center">
   <img width="920" src="./assets/matchpicker.png" alt="A compact champion search window with the matchup visible in the background">
@@ -81,7 +89,7 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Design preview · Version 0.7.0**
+**Design preview · Version 0.7.1**
 
 This repository showcases the Windows app. The source is private and there is no public download. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
@@ -89,7 +97,7 @@ The experimental build includes automated ready checks, hovers and bans. [Riot�
 
 ## Privacy and credits
 
-Settings, champion mastery order, personal ban history and recent match summaries stay on the user’s PC. The Challenger tab requests public regional standings. Opening an external profile link sends the selected profile to that site. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, champion mastery order, personal ban history and recent match summaries stay on the user’s PC. The Challenger tab requests public regional standings. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
