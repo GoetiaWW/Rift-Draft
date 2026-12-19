@@ -8,6 +8,14 @@
 
 Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
+## In testing · 0.11.2
+
+**Season** separates the ranked record from the games Veyra can actually review. Open a role to see its champions, win rate, KDA and recorded LP changes. **Next game** links one practice suggestion to the Solo/Duo games behind it.
+
+**Timeline** lines up purchases, fights and objectives with a slider for the recorded snapshots. Select a player in **Graphs** to compare gold, CS, XP or levels with their lane opponent.
+
+The leaderboard checks the connected server every minute while open and idle. Other regions show dated snapshots. The download above remains 0.11.1 while testing and release review continue.
+
 ## In a match
 
 Select **Live** in the champion guide to compare both teams. In draft, lane assignments are estimates based on visible picks. In game, Veyra uses available live stats.
