@@ -2,9 +2,9 @@
   <img src="./assets/banner.svg" width="100%" alt="Veyra for Windows — By Dev.Goetia">
 </p>
 
-<p align="center"><strong>League of Legends companion for Windows</strong><br>Version 0.11.0 · C# · WPF · WebView2</p>
+<p align="center"><strong>League of Legends companion for Windows</strong><br>Version 0.11.1 · C# · WPF · WebView2</p>
 
-<p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.11.0/Veyra-0.11.0-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.0">Release notes and checksum</a></p>
+<p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.11.1/Veyra-0.11.1-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.1">Release notes and checksum</a></p>
 
 Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
@@ -62,7 +62,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR. Each region shows 20 players with top champions, LP, wins and losses. Veyra checks [OP.GG’s leaderboard](https://op.gg/lol/leaderboards/tier?region=euw) every three minutes while the tab is open. Updates depend on the source. This preview uses anonymized standings.
+Switch between EUW, EUNE, NA and KR. Each region shows 20 players with top champions, LP, wins and losses. Veyra checks [OP.GG’s leaderboard](https://op.gg/lol/leaderboards/tier?region=euw) every three minutes while the tab is open. Updates depend on the source. This preview uses anonymized standings and sample champion portraits.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
@@ -82,7 +82,7 @@ The gold icon shows which role you’re editing. A saved hover comes first. If i
 
 ## Profile
 
-Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Click a name to open a public profile with available recent games. Expand a match for damage, gold, vision and KDA. Click the portrait to see that player's match stats. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
+Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Veyra retrieves missing players when League has the match on the connected server. Your saved stats stay visible if the lookup fails. Use **Retry** to check again. Click a name to open a public profile with available recent games. Expand a match for damage, gold, vision and KDA. Click the portrait to see that player's match stats. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
 
 **Activity** shows play times and win rates. The streak next to a player’s name counts consecutive wins or losses. Season totals and recorded matches are shown separately. League can return the same 20 matches for multiple pages. Older results, individual LP changes and timelines may be unavailable.
 
@@ -120,9 +120,9 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Windows test release · Version 0.11.0**
+**Windows test release · Version 0.11.1**
 
-[Download the Windows x64 installer](https://github.com/GoetiaWW/Veyra/releases/download/v0.11.0/Veyra-0.11.0-Setup.msi) or check the [release notes and checksum](https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.0). The installer is unsigned. Application source remains private. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
+[Download the Windows x64 installer](https://github.com/GoetiaWW/Veyra/releases/download/v0.11.1/Veyra-0.11.1-Setup.msi) or check the [release notes and checksum](https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.1). The installer is unsigned. Application source remains private. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
 The experimental build includes automated ready checks, hovers, bans and spell selection. [Riot’s guidance on third-party applications](https://support-leagueoflegends.riotgames.com/hc/en-us/articles/225266848-Third-Party-Applications) warns that automation can put an account at risk. The project has no Riot endorsement.
 
