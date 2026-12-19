@@ -1,16 +1,26 @@
-﻿<p align="center">
+<p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Veyra for Windows — By Dev.Goetia">
 </p>
 
-<p align="center"><strong>League of Legends companion for Windows</strong><br>Version 0.10.3 · C# · WPF · WebView2</p>
+<p align="center"><strong>League of Legends companion for Windows</strong><br>Version 0.11.0 · C# · WPF · WebView2</p>
 
-<p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.10.3/Veyra-0.10.3-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.10.3">Release notes and checksum</a></p>
+<p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.11.0/Veyra-0.11.0-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.0">Release notes and checksum</a></p>
+
+Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
 ## In a match
 
-Press **Ctrl+X** for both teams, rank and win rate where available, KDA, CS and your item path. Drag the header to move the panel within League. Click outside or press Ctrl+X again to hide it. The shortcut is active while League has focus in a match. Use windowed or borderless mode.
+Select **Live** in the champion guide to compare both teams. In draft, lane assignments are estimates based on visible picks. In game, Veyra uses available live stats.
+
+![Live match preview with demo champions](./assets/live.png)
+
+Use **Ctrl+X** in a windowed or borderless match to see both teams, ranks where available, KDA, CS and the selected champion’s items. Drag the header to move the panel. Click outside or press Ctrl+X again to hide it.
 
 <p align="center"><img src="./assets/panel.png" width="688" alt="Compact team panel using demonstration players with a Sylas Jungle item path"></p>
+
+Under **Overlays**, choose a corner and opacity. The optional tracker shows farming pace, estimated inventory value, objective reminders and a recommended skill order. The vision reminder uses time since the last vision score change. Choose up to three augments on the Mayhem page to pin during a game. These tiers measure popularity.
+
+![Overlay controls and preview](./assets/overlays.png)
 
 ## Players and news
 
@@ -20,13 +30,13 @@ Click the Veyra logo to search for a player on their server, open a champion gui
 
 ## Tier list
 
-Choose All to see every champion in their most-played lane, or filter by role. Sort by champion, win rate, pick rate, wins or games. The board uses historical EUW matches. A champion needs 3,000 games in a role to earn a tier. We sort by the lower bound of a 95% Wilson interval to give smaller samples less weight.
+Choose **Solo/Duo**, **Flex**, **ARAM**, **ARAM Mayhem** or **URF**. The ranked tables use [U.GG](https://u.gg/lol/tier-list) stats filtered by rank, server and role. Veyra sorts eligible picks by the lower bound of a 95% Wilson interval and assigns tiers by percentile within each role. Patch differences use percentage points for the world Emerald+ Solo/Duo snapshot. Mayhem uses [U.GG’s champion tiers](https://u.gg/lol/aram-mayhem-tier-list). [OP.GG’s URF rankings](https://op.gg/lol/modes/urf) use the last available URF patch, 26.04.
 
 ![Champion rankings with champion portraits and win rates](./assets/01-Tier-board.png)
 
 Select a champion to compare rune pages, spells, items, matchups and a four-row ability order. Veyra estimates the opposing lane from visible locked picks and historical role frequencies. You can correct it manually. Build suggestions display pick rates and win rates where data is available. Each component has its own sample.
 
-**Save to League** sends the previewed build to **Collection → Items** and checks the result. The guide, overlay and export share the same champion and role data. Item sets use patch 26.24 samples. Fewer than 100 core builds count as a small sample. Builds without reliable item data cannot be saved. Later item groups show options for each slot. Rune pages have their own controls. Every Jungle pair includes Smite. Choose D or F for Smite in Jungle and Flash in other roles. Keep preserves your current key where possible.
+**Save item set** sends the previewed build to **Collection → Items** and checks the result. The guide, overlay and export share the same champion and role data. Item sets use patch 26.24 samples. Fewer than 100 core builds count as a small sample. Builds without reliable item data cannot be saved. Later item groups show options for each slot. Rune pages have their own controls. Every Jungle pair includes Smite. Choose D or F for Smite in Jungle and Flash in other roles. Keep preserves your current key where possible.
 
 ![Fizz Jungle guide](./assets/jungle-build.png)
 
@@ -38,7 +48,11 @@ Support guides show the World Atlas quest and all five reward options.
 
 ![Nautilus Support guide](./assets/support-build.png)
 
-Guide data includes League recommendations and available samples from [OP.GG](https://op.gg/lol/champions), [U.GG](https://u.gg/lol/tier-list) and [OneTricks](https://www.onetricks.gg/champions/builds/Sion?role=jungle). Coverage varies by champion and role.
+### Champion research
+
+Explore 1,723 published pro matches across 173 champions from [lolvvv](https://www.lolvvv.com/champion/Sion/probuilds). Filter by role and region, then select a game to see both compositions, spells, runes and final items. The One-tricks tab shows available [OP.GG champion specialists](https://op.gg/lol/leaderboards/champions/sion) and their reported builds. A leaderboard entry alone does not establish that a player exclusively uses one champion.
+
+The Synergies tab combines published duo samples and recorded matches, keeping the samples separate. Abilities includes clips from [League of Legends](https://www.leagueoflegends.com/en-us/champions/sion/) where available.
 
 ### Counters
 
@@ -70,7 +84,13 @@ The gold icon shows which role you’re editing. A saved hover comes first. If i
 
 Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Click a name to open a public profile with available recent games. Expand a match for damage, gold, vision and KDA. Click the portrait to see that player's match stats. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
 
+**Activity** shows play times and win rates. The streak next to a player’s name counts consecutive wins or losses. Season totals and recorded matches are shown separately. League can return the same 20 matches for multiple pages. Older results, individual LP changes and timelines may be unavailable.
+
+![Player activity and play times](./assets/activity.png)
+
 ![Daily record and match cards with both teams](./assets/history.png)
+
+![Selected champion’s rune page](./assets/match-runes.png)
 
 ![Ten-player scoreboard and individual stats](./assets/scoreboard.png)
 
@@ -100,15 +120,15 @@ The app stores aggregate counts from 840,431 EUW ranked games played October 24 
 
 ## Project status
 
-**Windows test release · Version 0.10.3**
+**Windows test release · Version 0.11.0**
 
-[Download the Windows x64 installer](https://github.com/GoetiaWW/Veyra/releases/download/v0.10.3/Veyra-0.10.3-Setup.msi) or check the [release notes and checksum](https://github.com/GoetiaWW/Veyra/releases/tag/v0.10.3). The installer is unsigned. Application source remains private. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
+[Download the Windows x64 installer](https://github.com/GoetiaWW/Veyra/releases/download/v0.11.0/Veyra-0.11.0-Setup.msi) or check the [release notes and checksum](https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.0). The installer is unsigned. Application source remains private. Screenshots use demonstration accounts and sample personal histories. Matchup percentages use the bundled dataset.
 
 The experimental build includes automated ready checks, hovers, bans and spell selection. [Riot’s guidance on third-party applications](https://support-leagueoflegends.riotgames.com/hc/en-us/articles/225266848-Third-Party-Applications) warns that automation can put an account at risk. The project has no Riot endorsement.
 
 ## Privacy and credits
 
-Settings, champion mastery order, personal ban history and saved scoreboards, LP records and timelines stay on the user’s PC. The Leaderboard tab requests public regional standings. Player lookups send the requested Riot ID and region to OP.GG. A build lookup sends champion and role selections to OP.GG and U.GG. It excludes account IDs. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, champion mastery order, personal ban history and saved scoreboards, LP records and timelines stay on the user’s PC. The Leaderboard tab requests public regional standings. Player lookups send the requested Riot ID and region to OP.GG. Champion pool also checks U.GG. Pro photos load from lolvvv. The weekly version check contacts GitHub. A build lookup sends champion and role selections to OP.GG and U.GG. It excludes account IDs. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
